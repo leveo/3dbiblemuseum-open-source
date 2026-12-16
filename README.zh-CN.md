@@ -27,7 +27,7 @@
 
 ## 打开模型
 
-在上表选一个文件，点 **Download raw file** 即可下载，不需要会用 Git。请用 Blender 5.2 或更新版本打开。贴图已打包在建筑文件里。带 `surroundings` 的文件会链接旁边的建筑文件，两者须放在同一个文件夹。
+在[仓库首页](https://github.com/leveo/3dbiblemuseum-open-source)点 **Code › Download ZIP**，可以一次下载全部模型（约 140 MB），不需要会用 Git。只要一个文件时，在上表选中它，再点 **Download raw file**。请用 Blender 5.2 或更新版本打开。贴图已打包在建筑文件里。带 `surroundings` 的文件会链接旁边的建筑文件，两者须放在同一个文件夹。
 
 - 1 个单位等于 1 米，Z 轴向上。
 - 集合把复原部分、推测补配和展陈部件分开。

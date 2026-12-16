@@ -27,7 +27,7 @@ The Second Temple is open on the site. Ephesus is not open there yet, but you ca
 
 ## Open a model
 
-Choose a file above and press **Download raw file**. You do not need Git. Use Blender 5.2 or later. Textures are packed inside each building file. A surroundings file links to the building beside it, so keep both in the same folder.
+Press **Code › Download ZIP** at the top of this page to get every model (about 140 MB). You do not need Git. For a single file, choose it above and press **Download raw file**. Use Blender 5.2 or later. Textures are packed inside each building file. A surroundings file links to the building beside it, so keep both in the same folder.
 
 - One unit is one metre and Z points up.
 - Collections separate reconstructed fabric from conjectural additions and display pieces.
