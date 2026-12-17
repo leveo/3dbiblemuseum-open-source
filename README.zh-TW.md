@@ -23,7 +23,7 @@
 | 以弗所，2 世紀中葉 | [great-theatre-2nd-century.blend](models/02-ephesus/great-theatre-2nd-century.blend) | [great-theatre-2nd-century-surroundings.blend](models/02-ephesus/great-theatre-2nd-century-surroundings.blend) | [引用資料](models/02-ephesus/CREDITS.md) |
 | 以弗所，6 世紀後期 | [basilica-of-st-john.blend](models/02-ephesus/basilica-of-st-john.blend) | [basilica-of-st-john-surroundings.blend](models/02-ephesus/basilica-of-st-john-surroundings.blend) | [引用資料](models/02-ephesus/CREDITS.md) |
 
-第二聖殿已在網站開放。以弗所尚未在網站開放，但模型已經可以在這裡下載。
+第二聖殿和[以弗所](https://3dbiblemuseum.org/ephesus?lang=zh-TW)都已在網站開放。模型也可以在這裡下載。
 
 網站、語音導覽和影片提供九種語言：英文、希伯來文、希臘文、德文、西班牙文、葡萄牙文、法文、繁體中文和簡體中文。
 

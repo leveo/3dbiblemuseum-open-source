@@ -23,7 +23,7 @@ Modelos editables de Blender de lugares de la Biblia y de los primeros siglos de
 | Éfeso, mediados del siglo II | [great-theatre-2nd-century.blend](models/02-ephesus/great-theatre-2nd-century.blend) | [great-theatre-2nd-century-surroundings.blend](models/02-ephesus/great-theatre-2nd-century-surroundings.blend) | [Obras citadas](models/02-ephesus/CREDITS.md) |
 | Éfeso, finales del siglo VI | [basilica-of-st-john.blend](models/02-ephesus/basilica-of-st-john.blend) | [basilica-of-st-john-surroundings.blend](models/02-ephesus/basilica-of-st-john-surroundings.blend) | [Obras citadas](models/02-ephesus/CREDITS.md) |
 
-El Segundo Templo ya se puede visitar en el sitio. Éfeso aún no está abierto allí, pero ya puedes descargar aquí sus modelos.
+El Segundo Templo y [Éfeso](https://3dbiblemuseum.org/ephesus?lang=es) ya se pueden visitar en el sitio. También puedes descargar aquí sus modelos.
 
 El sitio, la audioguía y las películas están en nueve idiomas: inglés, hebreo, griego, alemán, español, portugués, francés y chino, tanto tradicional como simplificado.
 

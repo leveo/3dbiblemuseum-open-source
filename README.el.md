@@ -23,7 +23,7 @@
 | Έφεσος, μέσα 2ου αιώνα | [great-theatre-2nd-century.blend](models/02-ephesus/great-theatre-2nd-century.blend) | [great-theatre-2nd-century-surroundings.blend](models/02-ephesus/great-theatre-2nd-century-surroundings.blend) | [Έργα που αναφέρονται](models/02-ephesus/CREDITS.md) |
 | Έφεσος, τέλη 6ου αιώνα | [basilica-of-st-john.blend](models/02-ephesus/basilica-of-st-john.blend) | [basilica-of-st-john-surroundings.blend](models/02-ephesus/basilica-of-st-john-surroundings.blend) | [Έργα που αναφέρονται](models/02-ephesus/CREDITS.md) |
 
-Ο Δεύτερος Ναός είναι ήδη ανοιχτός στον ιστότοπο. Η Έφεσος δεν έχει ανοίξει ακόμη εκεί, αλλά μπορείτε ήδη να κατεβάσετε τα μοντέλα της από εδώ.
+Ο Δεύτερος Ναός και η [Έφεσος](https://3dbiblemuseum.org/ephesus?lang=el) είναι ανοιχτά στον ιστότοπο. Μπορείτε επίσης να κατεβάσετε τα μοντέλα από εδώ.
 
 Ο ιστότοπος, η ηχητική ξενάγηση και οι ταινίες διατίθενται σε εννέα γλώσσες: αγγλικά, εβραϊκά, ελληνικά, γερμανικά, ισπανικά, πορτογαλικά, γαλλικά, καθώς και κινεζικά σε παραδοσιακή και απλοποιημένη γραφή.
 

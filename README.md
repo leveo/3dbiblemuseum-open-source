@@ -23,7 +23,7 @@ Editable Blender models of places in the Bible and early church history, with cr
 | Ephesus, mid-second century | [great-theatre-2nd-century.blend](models/02-ephesus/great-theatre-2nd-century.blend) | [great-theatre-2nd-century-surroundings.blend](models/02-ephesus/great-theatre-2nd-century-surroundings.blend) | [Works cited](models/02-ephesus/CREDITS.md) |
 | Ephesus, late sixth century | [basilica-of-st-john.blend](models/02-ephesus/basilica-of-st-john.blend) | [basilica-of-st-john-surroundings.blend](models/02-ephesus/basilica-of-st-john-surroundings.blend) | [Works cited](models/02-ephesus/CREDITS.md) |
 
-The Second Temple is open on the site. Ephesus is not open there yet, but you can already download its models here.
+The Second Temple and [Ephesus](https://3dbiblemuseum.org/ephesus?lang=en) are both open on the site. You can also download the models here.
 
 The site, its audio guide and its films are in nine languages: English, Hebrew, Greek, German, Spanish, Portuguese, French, and Chinese in traditional and simplified characters.
 
