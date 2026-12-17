@@ -29,7 +29,7 @@ O sítio, o audioguia e os filmes estão disponíveis em nove línguas: inglês,
 
 ## Abrir um modelo
 
-Na [página principal do repositório](https://github.com/leveo/3dbiblemuseum-open-source), prima **Code › Download ZIP** para descarregar todos os modelos (cerca de 140 MB). Não precisa do Git. Para obter um único ficheiro, escolha-o na tabela acima e prima **Download raw file**. Utilize o Blender 5.2 ou uma versão posterior. As texturas estão incluídas em cada ficheiro de edifício. O ficheiro com a envolvente está ligado ao do edifício que o acompanha, por isso guarde ambos na mesma pasta.
+Na [página principal do repositório](https://github.com/leveo/3dbiblemuseum-open-source), prima **Code › Download ZIP** para descarregar todos os modelos (cerca de 200 MB). Não precisa do Git. Para obter um único ficheiro, escolha-o na tabela acima e prima **Download raw file**. Utilize o Blender 5.2 ou uma versão posterior. As texturas estão incluídas em cada ficheiro de edifício. O ficheiro com a envolvente está ligado ao do edifício que o acompanha, por isso guarde ambos na mesma pasta.
 
 - Uma unidade corresponde a um metro e o eixo Z aponta para cima.
 - As coleções (collections) separam as partes reconstituídas dos acréscimos conjeturais e dos elementos expositivos.
@@ -37,13 +37,15 @@ Na [página principal do repositório](https://github.com/leveo/3dbiblemuseum-op
 - No Segundo Templo, mostre apenas uma entrada do vestíbulo de cada vez: `B · 14A` ou as duas coleções `14B`. Seguem relatos antigos diferentes. O ficheiro abre com `14A`.
 - No mesmo ficheiro, **Scene › Custom Properties › Walk openings** abre as portas do Templo e afasta o véu da frente.
 - O interior do Santo dos Santos segue a Mishná: dois véus, paredes cobertas com placas de ouro e uma pedra baixa. Onde o texto não indica medidas nem padrões, os pormenores são proposta nossa.
+- Na sala anterior estão o candelabro, a mesa com os pães e o altar do incenso. A Bíblia e os textos rabínicos indicam a sua ordem. As distâncias exatas são escolha nossa.
+- O sumo sacerdote aparece junto ao grande altar, com uma ovelha para o holocausto, e outra vez na sala. Outras seis ofertas estão ocultas em `B · 11B`. Mostre uma de cada vez e oculte a ovelha.
 - Nos ficheiros com a envolvente, a linha de tempo tem marcadores para as estações e as horas de luz solar.
 
 ## Até que ponto são fiáveis
 
 São reconstituições baseadas na investigação, não levantamentos. Grande parte de cada edifício perdeu-se. Onde faltam dados, a forma é proposta nossa, e em algumas partes sobre as quais os especialistas divergem tivemos de escolher uma solução. As casas, as árvores e a vegetação da envolvente são ilustrativas. Nenhum dos autores ou instituições dos créditos reviu ou aprovou este trabalho, e nenhum especialista independente reviu ainda os modelos.
 
-Os modelos foram feitos para o Museu Bíblico 3D com OpenAI Codex, Blender e Python.
+Os modelos foram feitos para o Museu Bíblico 3D com OpenAI Codex, Claude da Anthropic, Blender e Python. No Segundo Templo, o sumo sacerdote, alguns animais e os recipientes de farinha partiram de malhas geradas com o Tripo Studio. A ovelha e o touro adaptam modelos CC0 da Grab3D, e as árvores de todas as envolventes foram geradas com o ProcThreeTree. Os [créditos](models/01-jerusalem-second-temple/CREDITS.md) indicam este material e as suas condições.
 
 Esta tradução foi feita com o apoio de inteligência artificial. Aguarda ainda a revisão de especialistas independentes e de falantes nativos.
 

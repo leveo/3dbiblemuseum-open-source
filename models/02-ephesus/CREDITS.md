@@ -1,8 +1,40 @@
 # Credits · Ephesus · The Great Theatre and the Basilica of St John
 
-Works cited by these models, each linked to the original. No text, picture or mesh from them is included, and each work keeps its own terms.
-The distant ground in the surroundings is shaped from the Mapzen terrain heights credited below.
+These models bring together the work of many people. Each entry links to the original and keeps its own terms.
 The authors and institutions have not reviewed or endorsed the reconstruction.
+
+## Material in the files
+
+- **[Ground of the surroundings](<https://registry.opendata.aws/terrain-tiles/>).** Shaped from Mapzen Terrain Tiles, zoom 14, read on 2026-12-15, then resampled and fitted to the ancient site by us. Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers.
+- **[Trees and shrubs in the surroundings](<https://github.com/SamG-Coder/ProcThreeTree/releases/tag/v2.17.3>).** Grown with ProcThreeTree 2.17.3 by SamG-Coder and contributors, with its bark and leaf pictures. MIT licence, reproduced below.
+
+<details><summary>Trees and shrubs in the surroundings · licence</summary>
+
+```text
+MIT License
+
+Copyright (c) 2026 SamG-Coder and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+</details>
 
 ## The buildings
 
@@ -46,35 +78,33 @@ The authors and institutions have not reviewed or endorsed the reconstruction.
 
 ## The surroundings
 
-| Work | Credit |
-| --- | --- |
-| [Terrarium z14 · 2026-12-15](<https://registry.opendata.aws/terrain-tiles/>) | Mapzen · Terrain Tiles |
-| [Plan 03 · S03](<https://austriaca.at/0xc1aa5572%200x003da358.pdf#page=657>) | G. Styhler-Aydın · ÖAW · FiE II/2 |
-| [Ephesus · pp. 19, 22–23, Ahmet Çinici (2006), p. 22](<https://whc.unesco.org/uploads/nominations/1018rev.pdf#page=22>) | Türkiye · UNESCO 1018rev |
-| [Ephesus and the Ephesia · abstract, Belevi](<https://kups.ub.uni-koeln.de/6368/>) | Friederike Stock (2015) |
-| [818256726 · approximate atlas anchor](<https://pleiades.stoa.org/places/818256726>) | R. Bagnall, R. Talbert, S. Gillies et al. (eds.) · Pleiades · CC BY 3.0 |
-| [Terrain Tiles · attribution](<https://github.com/tilezen/joerd/blob/master/docs/attribution.md>) | Tilezen Joerd · elevation data courtesy of the U.S. Geological Survey |
-| [Ephesos · Bio-Geo-Archives · pollen, M. Knipping / University of Hohenheim](<https://www.oeaw.ac.at/en/oeai/research/archaeological-sciences/bioarchaeology-lab/ephesos-bio-geo-archives>) | ÖAW · Bioarchaeology Lab |
-| [Quaternary Science Reviews 244, 106418 · fig. 5, p. 8](<https://www.hassl.at/publikationen/A333.pdf#page=8>) | F. Stock et al. (2020) |
-| [General Solar Position Calculations · pp. 1–2](<https://gml.noaa.gov/grad/solcalc/solareqns.PDF>) | NOAA GML |
-| [1018rev-002, 003](<https://whc.unesco.org/en/list/1018/maps/>) | UNESCO World Heritage Centre |
-| [Hanghaus 2 · Bauphasen, WE 1–2](<https://www.oeaw.ac.at/oeai/forschung/altertumswissenschaften/projekte-in-publikationsvorbereitung/ephesos-die-hanghaeuser/hanghaus-2>) | ÖAW · Österreichisches Archäologisches Institut |
-| [Terrace House 2 · approximate map point](<https://placewink.com/en/places/terrace-house-2>) | Placewink |
-| [Ephesos and its Harbors · pp. 333–337, figs. 9, 11–14](<https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/Ephese-Steskal2014.pdf#page=18>) | M. Steskal (2014) · plans after S. Groh (2006) |
-| [The Stratigraphy of the Tetragonos Agora §2.1.3 · pp. 11–13, Fig. 11](<https://austriaca.at/9783700170624.pdf#page=30>) | P. Scherrer · ÖAW |
-| [153236390 · market district](<https://pleiades.stoa.org/places/153236390>) | Pleiades · CC BY 3.0 |
-| [Annex · p. 24 · Harbour Baths and Stoa of Verulanus](<https://whc.unesco.org/uploads/nominations/1018rev.pdf#page=165>) | Türkiye · UNESCO 1018rev |
-| [JSAH 71 (2012) · Fig. 1](<https://kar.kent.ac.uk/40219/1/JSAH7104_05_Article_Karydis%20SMALL.pdf#page=2>) | N. Karydis & C. Vasilikou |
-| [St. Jean Anıtı · Ayasuluk Tepesi](<https://www.pau.edu.tr/ayasuluk/tr/sayfa/st-jean-aniti-bazilikasi>) | Pamukkale University · Ayasuluk Excavation |
-| [Ayasuluk · pp. 30–33](<https://whc.unesco.org/uploads/nominations/1018rev.pdf#page=30>) | Türkiye · UNESCO 1018rev |
-| [153236391 · approximate atlas anchor](<https://pleiades.stoa.org/places/153236391>) | R. Bagnall, R. Talbert, S. Gillies et al. (eds.) · Pleiades · CC BY 3.0 |
-| [Architectural Plan of the St. John Basilica · p. 33](<https://whc.unesco.org/uploads/nominations/1018rev.pdf#page=33>) | Türkiye · UNESCO 1018rev |
-| [Die Wasserversorgung von Ephesos in byzantinischer Zeit · pp. 601–608, 613, figs. 7–17](<https://www.frontinus.de/wp-content/uploads/2025/08/Publi.-Byzanz-Wiplinger-2010.pdf#page=11>) | G. Wiplinger (2010) |
-| [Ayasuluk Kalesi · İlk ve Son Efes](<https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=IAO01>) | T.C. Kültür ve Turizm Bakanlığı |
+| Work | Credit | Date |
+| --- | --- | --- |
+| [Der Zuschauerraum des Theaters von Ephesos · FiE II/2 · Plan 3](<https://austriaca.at/0xc1aa5572%200x003da358.pdf>) | Gudrun Styhler-Aydın · ÖAW · CC BY 4.0 except where indicated | 2022 |
+| [Ephesus · Nomination file 1018rev](<https://whc.unesco.org/uploads/nominations/1018rev.pdf>) | State Party of Türkiye · UNESCO World Heritage Centre · map on p. 22 by Ahmet Çinici (2006) | inscribed 2015 |
+| [Ephesus and the Ephesia – palaeogeographical and geoarchaeological research about a famous city in Western Anatolia](<https://kups.ub.uni-koeln.de/6368/>) | Friederike Stock · doctoral thesis, University of Cologne | 2015 |
+| [Theater of Ephesus · place 818256726](<https://pleiades.stoa.org/places/818256726>) | Jeffrey Becker · R. Bagnall, R. Talbert and S. Gillies, eds. · Pleiades · CC BY 3.0 |  |
+| [Human-environment interaction in the hinterland of Ephesos – As deduced from an in-depth study of Lake Belevi, west Anatolia](<https://www.hassl.at/publikationen/A333.pdf>) | Friederike Stock, Hannes Laermanns, Anna Pint, Maria Knipping, Sabine Wulf, Andreas R. Hassl, Andreas G. Heiss, Sabine Ladstätter, Stephan Opitz, Helmut Schwaiger and Helmut Brückner · Quaternary Science Reviews 244, 106418 · DOI 10.1016/j.quascirev.2020.106418 | 2020 |
+| [Human impact on Holocene sediment dynamics in the Eastern Mediterranean – the example of the Roman harbour of Ephesus](<https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/Ephese-Stock2016.pdf>) | Friederike Stock, Maria Knipping, Anna Pint, Sabine Ladstätter, Hugo Delile, Andreas G. Heiss, Hannes Laermanns, Piers D. Mitchell, René Ployer, Martin Steskal, Ursula Thanheiser, Ralf Urz, Volker Wennrich and Helmut Brückner · Earth Surface Processes and Landforms 41(7), 980–996 · DOI 10.1002/esp.3914 | 2016 |
+| [Ephesos · Bio-Geo-Archives](<https://www.oeaw.ac.at/en/oeai/research/archaeological-sciences/bioarchaeology-lab/ephesos-bio-geo-archives>) | Austrian Archaeological Institute, ÖAW · pollen by M. Knipping, University of Hohenheim |  |
+| [Olive · Olea europaea](<https://www.kew.org/plants/olive>) | Royal Botanic Gardens, Kew |  |
+| [Seed germination studies of Sarcopoterium spinosum (L.) Spach (Rosaceae)](<https://www.um.edu.mt/library/oar/bitstream/123456789/104717/1/Seed_germination_studies_of_Sarcopoterium_spinosum_%28L.%29_Spach_%28Rosaceae%29_2009.pdf>) | Gianluigi Bacchetta, Joseph Buhagiar, Giuseppe Fenu, Efisio Mattana and Francesca Meloni · University of Malta repository | 2009 |
+| [General Solar Position Calculations](<https://gml.noaa.gov/grad/solcalc/solareqns.PDF>) | NOAA Global Monitoring Laboratory | undated |
+| [Ephesus · Maps](<https://whc.unesco.org/en/list/1018/maps/>) | UNESCO World Heritage Centre | inscribed 2015 |
+| [Hanghaus 2](<https://www.oeaw.ac.at/oeai/forschung/altertumswissenschaften/projekte-in-publikationsvorbereitung/ephesos-die-hanghaeuser/hanghaus-2>) | Austrian Archaeological Institute, ÖAW |  |
+| [Terrace House 2 · map point](<https://placewink.com/en/places/terrace-house-2>) | Placewink |  |
+| [Ephesos and its Harbors: A City in Search of its Place](<https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/Ephese-Steskal2014.pdf>) | Martin Steskal · S. Ladstätter, F. Pirson and T. Schmidts, eds., Harbors and Harbor Cities in the Eastern Mediterranean, BYZAS 19, 325–338 · plans after S. Groh (2006) | 2014 |
+| [The Stratigraphy of the Tetragonos Agora · The Amphorae of Roman Ephesus](<https://austriaca.at/9783700170624.pdf>) | Peter Scherrer · Tamás Bezeczky, FiE XV/1, §2.1 · ÖAW | 2013 |
+| [Commercial Market (Tetragonos Agora) · place 153236390](<https://pleiades.stoa.org/places/153236390>) | Jeffrey Becker · R. Bagnall, R. Talbert and S. Gillies, eds. · Pleiades · CC BY 3.0 |  |
+| [The Vaults of St. John the Theologian at Ephesos: Visualizing Justinian’s Church](<https://kar.kent.ac.uk/40219/1/JSAH7104_05_Article_Karydis%20SMALL.pdf>) | Nikolaos Karydis · fig. 1 with Carolina Vasilikou · JSAH 71(4), 524–551 | 2012 |
+| [St. Jean Anıtı (Bazilikası)](<https://www.pau.edu.tr/ayasuluk/tr/sayfa/st-jean-aniti-bazilikasi>) | Pamukkale University · Ayasuluk Excavation | excavation archive |
+| [Basilica of St. John · place 153236391](<https://pleiades.stoa.org/places/153236391>) | Jeffrey Becker · R. Bagnall, R. Talbert and S. Gillies, eds. · Pleiades · CC BY 3.0 |  |
+| [Die Wasserversorgung von Ephesos in byzantinischer Zeit](<https://www.frontinus.de/wp-content/uploads/2025/08/Publi.-Byzanz-Wiplinger-2010.pdf>) | Gilbert Wiplinger · F. Daim and J. Drauschke, eds., Byzanz – das Römerreich im Mittelalter 2,2, Verlag des RGZM | 2010 |
+| [Ayasuluk Kalesi](<https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=IAO01>) | Ministry of Culture and Tourism of Türkiye |  |
 
 ## Survey and drawing credits
 
-The Austrian Academy of Sciences volumes are CC BY 4.0 except where indicated. Changes: units converted, periods separated, curves and symmetry simplified, missing fabric and colours supplied.
+The Austrian Academy of Sciences volumes are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) except where indicated. Changes: units converted, periods separated, curves and symmetry simplified, missing fabric and colours supplied.
 
 - **S03 · FiE II/2 · Plans 3–4 and base for plate 19.1** · Survey by S. Akyüz, G. A. Arapoğlu, O. Arisan, A. Aschauer, N. Bachofner, M. Berlinger, E. Budak, V. Capresi, M. Demirli, C. Erlach, V. Felber, A. Grünsteidl, U. Herrmann, M. Hofbauer, R. Kellner, E. Köse, H. A. Liebich, M. Maringer, I. Mayer, R. Ochsenfarth, A. Öztürk, G. Styhler-Aydın, S. Swientek, B. Thuswaldner, G. Varinlioğlu, C. Walcher, A. Willmer, R. Yazıcı. Digital drafting by S. Akyüz, G. Alğok, E. S. Bellibaş, E. Demir, O. Dolman, J. Florianschütz, M. Hofbauer, B. Kepenek, M. Maringer, R. Ochsenfarth, S. Seidel, C. Şerbest, G. Styhler-Aydın, N. E. Tekin. Analysis and graphics by G. Styhler-Aydın. [Original](<https://austriaca.at/0xc1aa5572%200x003da358.pdf#page=243>)
 - **S05 · FiE II/2 · Plan 5a, existing section** · 3D survey by I. Mayer, TU Wien. Survey by G. A. Arapoğlu, E. Budak, M. Demirli, G. Styhler-Aydın, H. A. Liebich, E. Köse, A. Öztürk, G. Varinlioğlu. Digital drafting by E. S. Bellibaş, E. Demir, B. Kepenek, C. Şerbest, G. Styhler-Aydın, N. E. Tekin. Drawing by G. Styhler-Aydın. [Original](<https://austriaca.at/0xc1aa5572%200x003da358.pdf#page=243>)

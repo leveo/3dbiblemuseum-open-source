@@ -1,8 +1,43 @@
 # Credits · Jerusalem · The Second Temple, c. 66 CE
 
-Works cited by these models, each linked to the original. No text, picture or mesh from them is included, and each work keeps its own terms.
-The distant ground in the surroundings is shaped from the Mapzen terrain heights credited below.
+These models bring together the work of many people. Each entry links to the original and keeps its own terms.
 The authors and institutions have not reviewed or endorsed the reconstruction.
+
+## Material in the files
+
+- **[High priest, goat, ram, pigeons and dishes of flour](<https://www.tripo3d.ai/>).** Meshes generated for this museum with Tripo Studio H3.5 by VAST, on a paid plan, from our own reference pictures made with OpenAI image generation. Reduced, reshaped and partly rebuilt by us. The face shows no real person.
+- **[Sheep](<https://grab3d.com/models/animals/sheep/>).** Grab3D, CC0 1.0. AI-assisted model, reduced and adapted by us.
+- **[Black Bull](<https://grab3d.com/models/animals/bull/>).** Grab3D, CC0 1.0. AI-assisted model, reduced and adapted by us.
+- **[Ground of the surroundings](<https://registry.opendata.aws/terrain-tiles/>).** Shaped from Mapzen Terrain Tiles, zoom 14, read on 2026-12-15, then resampled and fitted to the ancient site by us. SRTM terrain data courtesy of the U.S. Geological Survey.
+- **[Trees and shrubs in the surroundings](<https://github.com/SamG-Coder/ProcThreeTree/releases/tag/v2.17.3>).** Grown with ProcThreeTree 2.17.3 by SamG-Coder and contributors, with its bark and leaf pictures. MIT licence, reproduced below.
+
+<details><summary>Trees and shrubs in the surroundings · licence</summary>
+
+```text
+MIT License
+
+Copyright (c) 2026 SamG-Coder and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+</details>
 
 ## The buildings
 
@@ -67,19 +102,38 @@ The authors and institutions have not reviewed or endorsed the reconstruction.
 | [Tamid](<https://www.sefaria.org/Tamid.29b>) | Babylonian Talmud · Sefaria, William Davidson Edition, Koren–Steinsaltz (CC BY-NC) | Late Antiquity |
 | [Rashi on Yoma](<https://www.sefaria.org/Rashi_on_Yoma.52b.8.2>) | Rashi (Solomon ben Isaac) · Sefaria, Vilna Edition (public domain) | Eleventh century |
 | [Histories V](<https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/5A*.html>) | Cornelius Tacitus · Clifford H. Moore, trans., Loeb Classical Library, LacusCurtius | c. 100–110 CE, translation 1931 |
+| [Exodus](<https://www.sefaria.org/Exodus.28?lang=bi>) | Miqra according to the Masorah · The Jewish Publication Society, THE JPS TANAKH: Gender-Sensitive Edition · Sefaria | Hebrew text with 2023 JPS edition |
+| [Leviticus](<https://www.sefaria.org/Leviticus.1?lang=bi>) | Miqra according to the Masorah · The Jewish Publication Society, THE JPS TANAKH: Gender-Sensitive Edition · Sefaria | Hebrew text with 2023 JPS edition |
+| [Mishnah Zevachim](<https://www.sefaria.org/Mishnah_Zevachim.5?lang=bi>) | Kehati · Sefaria, William Davidson Edition, Koren–Steinsaltz | Redacted c. 200 CE |
+| [Mishnah Menachot](<https://www.sefaria.org/Mishnah_Menachot.5.3?lang=bi>) | Kehati · Sefaria, William Davidson Edition, Koren–Steinsaltz | Redacted c. 200 CE |
+| [Mishnah Berakhot](<https://www.sefaria.org/Mishnah_Berakhot.9.5?lang=bi>) | Kehati · Sefaria, William Davidson Edition, Koren–Steinsaltz | Redacted c. 200 CE |
+| [Mishneh Torah · Vessels of the Sanctuary and Those Who Serve Therein](<https://www.sefaria.org/Mishneh_Torah%2C_Vessels_of_the_Sanctuary_and_Those_Who_Serve_Therein.9.9?lang=bi>) | Moses Maimonides · Torat Emet 363 · Eliyahu Touger, Moznaim · Sefaria | 12th century, trans. c. 1986–2007 |
+| [האפוד, אבני החושן והשמיר · The Ephod, the Stones of the Breastplate and the Shamir](<https://www.machonso.org/uploads/images/hamaayan%20217.pdf#page=21>) | זהר עמר · Zohar Amar, Bar-Ilan University · המעין 56(3), no. 217 | 2016 |
+| [Chemical analysis of Murex-dyed textiles from wadi Murabba’at, Israel](<https://tekhelet.com/pdf/Sukenik.pdf#page=1>) | Naama Sukenik, Alexander Varvak, Zohar Amar, David Iluz · Israel Antiquities Authority and Bar-Ilan University · Journal of Archaeological Science: Reports 3 · DOI 10.1016/j.jasrep.2015.08.003 | 2015 |
+| [מראה כוהן · The Priestly Vestments in Second Temple Period Texts as a Social and Cultic Symbol in Light of the Study of Dress in Antiquity](<https://cris.biu.ac.il/en/publications/%D7%9E%D7%A8%D7%90%D7%94-%D7%9B%D7%95%D7%94%D7%9F-%D7%91%D7%92%D7%93%D7%99-%D7%94%D7%9B%D7%95%D7%94%D7%A0%D7%99%D7%9D-%D7%91%D7%99%D7%9E%D7%99-%D7%91%D7%99%D7%AA-%D7%A9%D7%A0%D7%99-%D7%9B%D7%A1%D7%9E%D7%9C-%D7%9E%D7%A2%D7%9E%D7%93%D7%99-%D7%95%D7%A4%D7%95%D7%9C%D7%97%D7%A0%D7%99-%D7%9C%D7%90%D7%95%D7%A8-%D7%97%D7%A7%D7%A8-%D7%94/>) | איל רגב, יחזקאל ששון · Bar-Ilan University research portal · מדעי היהדות 60(2) | 2025 |
+| [Toward a Grammar of Sacrifice: Hierarchic Patterns in the Israelite Sacrificial System](<https://cris.huji.ac.il/en/publications/toward-a-grammar-of-sacrifice-hierarchic-patterns-in-the-israelit-2/>) | Naphtali S. Meshel · The Hebrew University of Jerusalem research portal · Journal of Biblical Literature 132(3) | 2013 |
+| [The pilgrimage economy of Early Roman Jerusalem (1st century BCE–70 CE) reconstructed from the δ15N and δ13C values of goat and sheep remains](<https://www.sciencedirect.com/science/article/abs/pii/S0305440313002410>) | Gideon Hartman, Guy Bar-Oz, Ram Bouchnick, Ronny Reich · Journal of Archaeological Science 40 · DOI 10.1016/j.jas.2013.07.001 | 2013 |
+| [Who is Liable?](<https://www.jtsa.edu/torah/who-is-liable/>) | Alan Cooper · Jewish Theological Seminary | 2025-04-04 |
+| [Menachot](<https://www.sefaria.org/Menachot.28b>) | Babylonian Talmud · Sefaria, William Davidson Edition, Koren–Steinsaltz (CC BY-NC) | Late antiquity |
+| [Jewish War VII](<https://earlyjewishwritings.com/text/josephus/war7.html>) | Flavius Josephus · translated by William Whiston, Early Jewish Writings | Late first century CE |
+| [Jewish Antiquities III](<https://earlyjewishwritings.com/text/josephus/ant3.html>) | Flavius Josephus · translated by William Whiston, Early Jewish Writings | End of the first century CE |
+| [Graffito with temple vessels](<https://artsandculture.google.com/asset/graffito-with-temple-vessels/6AF3nkUQE5pdeA>) | The Israel Museum, Jerusalem · Israel Antiquities Authority, curator David Mevorah, Google Arts & Culture | Dated by the museum to the first century BCE, Herodian period |
+| [Antigonos (Mattathias) (40–37 BCE) · Prutah](<https://data1.geo.univie.ac.at/projects/muenzeundmacht/node/1663%3Flanguage=en.html>) | The Israel Museum · digital exhibition catalogue Münze und Macht, University of Vienna | 40–37 BCE |
+| [The Unique Base on the Menorah of the Arch of Titus](<https://library.biblicalarchaeology.org/sidebar/the-unique-base-on-the-menorah-of-the-arch-of-titus/>) | Steven Fine · Biblical Archaeology Review, May/June 2017 | 2017 |
+| [The Location of the Vessels According to Chazal (II)](<https://www.etzion.org.il/en/location-vessels-according-chazal-ii>) | Yitzchak Levy · Yeshivat Har Etzion · Virtual Beit Midrash · 8 Feb 2016 |  |
+| [The Temple as a Marker of Jewish Identity Before and After 70 CE](<https://campuspress.yale.edu/stevenfraade/files/2015/09/Temple-1mqtruy.pdf#page=2>) | Steven D. Fraade · In Jewish Identities in Antiquity, ed. L. I. Levine and D. R. Schwartz · Mohr Siebeck 2009, pp. 237–265 |  |
 
 ## The surroundings
 
-| Work | Credit |
-| --- | --- |
-| [Terrarium z14 · 2026-12-15](<https://registry.opendata.aws/terrain-tiles/>) | Mapzen · Terrain Tiles |
-| [p. 30 · Plan of area at Southern Wall](<https://vilnay.kinneret.ac.il/wp-content/uploads/2024/02/Jerusalem-revealed-archaeology-in-the-Holy-City.pdf#page=36>) | B. Mazar · Jerusalem Revealed |
-| [973646718 · approximate atlas anchor](<https://pleiades.stoa.org/places/973646718>) | R. Bagnall, R. Talbert, S. Gillies et al. (eds.) · Pleiades · CC BY 3.0 |
-| [Terrain Tiles · attribution](<https://github.com/tilezen/joerd/blob/master/docs/attribution.md>) | Tilezen Joerd · elevation data courtesy of the U.S. Geological Survey |
-| [Wood Economy in Early Roman Period Jerusalem · abstract](<https://doi.org/10.1086/705729>) | H. Roth, Y. Gadot & D. Langgut (2019) |
-| [War 5.3.2 · Scopus and the approach to the city](<https://penelope.uchicago.edu/Josephus/war-5.html>) | Flavius Josephus · W. Whiston |
-| [War 6.1.1 · suburban gardens before clearance in 70 CE](<https://penelope.uchicago.edu/Josephus/war-6.html>) | Flavius Josephus · W. Whiston |
-| [General Solar Position Calculations · pp. 1–2](<https://gml.noaa.gov/grad/solcalc/solareqns.PDF>) | NOAA GML |
-| [Old City of Jerusalem · coordinates](<https://whc.unesco.org/en/list/148/>) | UNESCO World Heritage Centre |
-| [The Upper City during the Second Temple Period · Herodian Quarter, Palatial Mansion (indexed excerpts)](<https://www.gov.il/en/pages/jerusalem-the-upper-city-during-the-second-temple-period>) | Israel Ministry of Foreign Affairs |
-| [War 5.4.1 · opposing rows of houses](<https://penelope.uchicago.edu/Josephus/war-5.html#S4.1>) | Flavius Josephus · W. Whiston |
+| Work | Credit | Date |
+| --- | --- | --- |
+| [The Archaeological Excavations near the Temple Mount · Jerusalem Revealed](<https://vilnay.kinneret.ac.il/wp-content/uploads/2024/02/Jerusalem-revealed-archaeology-in-the-Holy-City.pdf>) | Benjamin Mazar · Yigael Yadin, ed., Yale University Press / Israel Exploration Society · plan, p. 30 | 1976 |
+| [Second Temple, Jerusalem · place 973646718](<https://pleiades.stoa.org/places/973646718>) | Jeffrey Becker, Sean Gillies · R. Bagnall, R. Talbert and S. Gillies, eds. · Pleiades · CC BY 3.0 |  |
+| [City of Jerusalem Biodiversity Report](<https://web.archive.org/web/20251029143801/http://cbc.iclei.org/wp-content/uploads/2016/09/Jerusalem-Biodiversity-Report_2013.pdf>) | prepared by Helene Roumani · Jerusalem Municipality, Society for the Protection of Nature in Israel and ICLEI · archived copy | 2013 |
+| [Wood Economy in Early Roman Period Jerusalem](<https://doi.org/10.1086/705729>) | Helena Roth, Yuval Gadot and Dafna Langgut · Bulletin of the American Schools of Oriental Research 382, 71–87 | 2019 |
+| [Jewish War V](<https://penelope.uchicago.edu/Josephus/war-5.html>) | Flavius Josephus · William Whiston, trans., University of Chicago | Late first century CE |
+| [Jewish War VI](<https://penelope.uchicago.edu/Josephus/war-6.html>) | Flavius Josephus · William Whiston, trans., University of Chicago | Late first century CE |
+| [Olive · Olea europaea](<https://www.kew.org/plants/olive>) | Royal Botanic Gardens, Kew |  |
+| [General Solar Position Calculations](<https://gml.noaa.gov/grad/solcalc/solareqns.PDF>) | NOAA Global Monitoring Laboratory | undated |
+| [Old City of Jerusalem and its Walls](<https://whc.unesco.org/en/list/148/>) | UNESCO World Heritage Centre | inscribed 1981 |
+| [The Upper City during the Second Temple Period](<https://www.gov.il/en/pages/jerusalem-the-upper-city-during-the-second-temple-period>) | Israel Ministry of Foreign Affairs |  |

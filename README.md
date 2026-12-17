@@ -29,7 +29,7 @@ The site, its audio guide and its films are in nine languages: English, Hebrew, 
 
 ## Open a model
 
-Press **Code › Download ZIP** at the top of this page to get every model (about 140 MB). You do not need Git. For a single file, choose it above and press **Download raw file**. Use Blender 5.2 or later. Textures are packed inside each building file. A surroundings file links to the building beside it, so keep both in the same folder.
+Press **Code › Download ZIP** at the top of this page to get every model (about 200 MB). You do not need Git. For a single file, choose it above and press **Download raw file**. Use Blender 5.2 or later. Textures are packed inside each building file. A surroundings file links to the building beside it, so keep both in the same folder.
 
 - One unit is one metre and Z points up.
 - Collections separate reconstructed fabric from conjectural additions and display pieces.
@@ -37,13 +37,15 @@ Press **Code › Download ZIP** at the top of this page to get every model (abou
 - In the Second Temple, show one porch entrance at a time: `B · 14A`, or both `14B` collections. They follow different ancient accounts. The file opens with `14A`.
 - In the same file, **Scene › Custom Properties › Walk openings** opens the temple doors and draws the front curtain aside.
 - The inside of the Holy of Holies follows the Mishnah: two curtains, walls covered with gold sheets, and a low stone. Where the text gives no size or pattern, the detail is our proposal.
+- The hall before it holds the lampstand, the table with its bread and the altar of incense. The Bible and rabbinic texts give their order. The exact distances are our choice.
+- The high priest stands beside the great altar, with a sheep for the burnt offering, and again in the hall. Six other offerings are hidden in `B · 11B`. Show one at a time and hide the sheep.
 - A surroundings file has markers on the timeline for seasons and hours of sunlight.
 
 ## How far to trust them
 
 These are research-informed reconstructions, not surveys. Much of each building is lost. Where evidence runs out, the shape is our proposal, and scholars disagree about parts that we had to settle one way. The houses, trees and planting in the surroundings are illustrative. No author or institution in the credits has reviewed or endorsed this work, and no independent specialist has reviewed the models yet.
 
-The models were made for 3D Bible Museum with OpenAI Codex, Blender and Python.
+The models were made for 3D Bible Museum with OpenAI Codex, Anthropic’s Claude, Blender and Python. In the Second Temple, the high priest, some animals and the dishes of flour began as meshes generated with Tripo Studio. The sheep and the bull adapt CC0 models by Grab3D, and ProcThreeTree grew the trees in all the surroundings. The [credits](models/01-jerusalem-second-temple/CREDITS.md) list this material with its terms.
 
 The translations on the site and of this page were made with AI assistance. Independent specialist review and native-speaker review of the seven newest languages are still pending: Hebrew, Greek, German, Spanish, Portuguese, French and Traditional Chinese.
 

@@ -29,7 +29,7 @@ Die Website, der Audioguide und die Filme gibt es in neun Sprachen: Englisch, He
 
 ## Ein Modell öffnen
 
-Klicken Sie auf der [Startseite des Repositorys](https://github.com/leveo/3dbiblemuseum-open-source) auf **Code › Download ZIP**, um alle Modelle herunterzuladen (etwa 140 MB). Git brauchen Sie dafür nicht. Für eine einzelne Datei wählen Sie sie oben in der Tabelle aus und klicken auf **Download raw file**. Verwenden Sie Blender 5.2 oder neuer. Die Texturen sind in jeder Gebäudedatei enthalten. Eine Datei mit Umgebung ist mit der Gebäudedatei daneben verknüpft. Lassen Sie deshalb beide im selben Ordner.
+Klicken Sie auf der [Startseite des Repositorys](https://github.com/leveo/3dbiblemuseum-open-source) auf **Code › Download ZIP**, um alle Modelle herunterzuladen (etwa 200 MB). Git brauchen Sie dafür nicht. Für eine einzelne Datei wählen Sie sie oben in der Tabelle aus und klicken auf **Download raw file**. Verwenden Sie Blender 5.2 oder neuer. Die Texturen sind in jeder Gebäudedatei enthalten. Eine Datei mit Umgebung ist mit der Gebäudedatei daneben verknüpft. Lassen Sie deshalb beide im selben Ordner.
 
 - Eine Einheit entspricht einem Meter, die Z-Achse zeigt nach oben.
 - Sammlungen (collections) trennen die rekonstruierte Bausubstanz von vermuteten Ergänzungen und Ausstellungsobjekten.
@@ -37,13 +37,15 @@ Klicken Sie auf der [Startseite des Repositorys](https://github.com/leveo/3dbibl
 - Blenden Sie beim Zweiten Tempel immer nur einen Eingang der Vorhalle ein: `B · 14A` oder beide Sammlungen `14B`. Sie folgen unterschiedlichen antiken Berichten. Beim Öffnen ist `14A` zu sehen.
 - In derselben Datei öffnet **Scene › Custom Properties › Walk openings** die Türen des Tempels und zieht den vorderen Vorhang zur Seite.
 - Das Innere des Allerheiligsten folgt der Mischna: zwei Vorhänge, mit Goldblech verkleidete Wände und ein niedriger Stein. Wo der Text weder Maße noch Muster nennt, sind die Einzelheiten unser Vorschlag.
+- In der Halle davor stehen der Leuchter, der Tisch mit den Broten und der Räucheraltar. Ihre Anordnung geben die Bibel und rabbinische Texte an. Die genauen Abstände sind unsere Wahl.
+- Der Hohepriester steht neben dem großen Altar, mit einem Schaf für das Brandopfer, und noch einmal in der Halle. Sechs weitere Opfergaben sind in `B · 11B` ausgeblendet. Zeigen Sie immer nur eine an und blenden Sie das Schaf aus.
 - In den Dateien mit Umgebung stehen auf der Zeitleiste Markierungen für Jahreszeiten und Sonnenstände.
 
 ## Wie verlässlich sind die Modelle?
 
 Es handelt sich um Rekonstruktionen auf der Grundlage der Forschung, nicht um Vermessungen. Von jedem Gebäude ist vieles verloren. Wo die Belege enden, ist die Form unser Vorschlag. Über manche Teile sind sich Fachleute uneinig, und wir mussten uns für eine Lösung entscheiden. Häuser, Bäume und Bepflanzung in der Umgebung dienen nur der Veranschaulichung. Niemand von den genannten Verfassern und Institutionen hat diese Arbeit geprüft oder gebilligt, und auch unabhängige Fachleute haben die Modelle noch nicht geprüft.
 
-Die Modelle entstanden für das 3D-Bibel-Museum mit OpenAI Codex, Blender und Python.
+Die Modelle entstanden für das 3D-Bibel-Museum mit OpenAI Codex, Claude von Anthropic, Blender und Python. Beim Zweiten Tempel entstanden der Hohepriester, einige Tiere und die Schalen mit Mehl aus Netzen, die mit Tripo Studio erzeugt wurden. Schaf und Stier sind Bearbeitungen von CC0-Modellen von Grab3D, die Bäume in allen Umgebungen wurden mit ProcThreeTree erzeugt. Die [Nachweise](models/01-jerusalem-second-temple/CREDITS.md) nennen dieses Material und seine Bedingungen.
 
 Diese Übersetzung ist mit KI-Unterstützung entstanden. Eine unabhängige fachliche und muttersprachliche Prüfung steht noch aus.
 

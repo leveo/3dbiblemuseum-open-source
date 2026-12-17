@@ -1,26 +1,26 @@
 {
-  "workshop": "610404f701942303da1436e1d760f75165ceb726",
+  "workshop": "5984deafdb0a75b277411fedb52a53e653f92fd6",
   "models": {
     "01-jerusalem-second-temple": {
       "title": "Jerusalem · The Second Temple, c. 66 CE",
-      "recipe": "b38e7f5e0b05b00a1b672ddf5f568019eb21b4eaebbf3544ee77d2ef76c5b63a",
-      "works": 70,
+      "recipe": "4cece52022b13c933b3a71a105979b468017aa926e8dfc679d21dcab556ae6ab",
+      "works": 89,
       "sha256": {
-        "models/01-jerusalem-second-temple/second-temple.blend": "aaa6eaded3c087fbec882008dd058a79413cab6fe688d06a94ec5522c7b71c33",
-        "models/01-jerusalem-second-temple/second-temple-surroundings.blend": "f3fbc7eb6c8b8822e047fbdff479b75a70527ece525e38322cd3a532eb4ca582"
+        "models/01-jerusalem-second-temple/second-temple.blend": "2e4bd103a8e15ab5c4d1edb62196a97d89c06ac39b79da6bb0df0148494c674d",
+        "models/01-jerusalem-second-temple/second-temple-surroundings.blend": "56d3b762bf3f9a81fb0b4dcc40f7cfbc66d17a006181c8c480a53813e006f782"
       }
     },
     "02-ephesus": {
       "title": "Ephesus · The Great Theatre and the Basilica of St John",
-      "recipe": "398fe3844e187ea01a04752aee683d0e0d0bb4838228972996939d29303f1375",
-      "works": 58,
+      "recipe": "b5f1d4fa908279d914af3b5cb91fcae76fdef6ae06c0f49461f3dd19454842a2",
+      "works": 56,
       "sha256": {
-        "models/02-ephesus/great-theatre-1st-century.blend": "8c3eb423ea9e134409811e6cf6f93ac8b32c82d513570bd4e063c7bb2912f031",
-        "models/02-ephesus/great-theatre-1st-century-surroundings.blend": "0e136b0cafd0174fa64b55e3e8d50190b332383e5e2af9ba0cb6b5b92bd5c698",
-        "models/02-ephesus/great-theatre-2nd-century.blend": "dae3dd3b1f25c45d869e5a98277ee087afcd3eeda012bb28973383ef38f39aea",
-        "models/02-ephesus/great-theatre-2nd-century-surroundings.blend": "27f8e53f5ff900d5b37225722b7175228463fd5cf4bacb899ec946d813a0b958",
-        "models/02-ephesus/basilica-of-st-john.blend": "e851c8381d14fc9beadae6db077a9435953c95ae7355123a821918976cb0aa24",
-        "models/02-ephesus/basilica-of-st-john-surroundings.blend": "bf01357b2950107fcb8d4a2369fa1a6d6fd1e8fa51763289f11bf8d3974c384e"
+        "models/02-ephesus/great-theatre-1st-century.blend": "44fb1d3066191a875d8e1df96fc1e658e199f6bb9911a5f7fb58de4011f7dab2",
+        "models/02-ephesus/great-theatre-1st-century-surroundings.blend": "269f58adba7fa496dfeaacadb857eeece64346ff0e46a05c2de1c3e78d6806b7",
+        "models/02-ephesus/great-theatre-2nd-century.blend": "fcbbb2c8fc0717cc7b903baf10b7a752502b2b6c133a249e75151965c9896294",
+        "models/02-ephesus/great-theatre-2nd-century-surroundings.blend": "616315c701b6915043962f20f30cb681485b5f911470d9b8f1286ff482fd59d2",
+        "models/02-ephesus/basilica-of-st-john.blend": "25fd74277b21d5c297c8cfa58cb83e69ed8fc3178071b748db2a87d85fd20ea7",
+        "models/02-ephesus/basilica-of-st-john-surroundings.blend": "2148e0a10801514186a2c06aaa260a05de3fe1529b69df463cfbe3c25a0ca93b"
       }
     }
   }

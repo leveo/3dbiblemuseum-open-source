@@ -29,7 +29,7 @@ Le site, l’audioguide et les films sont disponibles en neuf langues : anglais,
 
 ## Ouvrir un modèle
 
-Sur la [page d’accueil du dépôt](https://github.com/leveo/3dbiblemuseum-open-source), cliquez sur **Code › Download ZIP** pour télécharger tous les modèles (environ 140 Mo). Git n’est pas nécessaire. Pour un seul fichier, choisissez-le dans le tableau ci-dessus, puis cliquez sur **Download raw file**. Utilisez Blender 5.2 ou une version plus récente. Les textures sont incluses dans chaque fichier de bâtiment. Un fichier avec les environs est lié au bâtiment placé à côté de lui. Gardez donc les deux dans le même dossier.
+Sur la [page d’accueil du dépôt](https://github.com/leveo/3dbiblemuseum-open-source), cliquez sur **Code › Download ZIP** pour télécharger tous les modèles (environ 200 Mo). Git n’est pas nécessaire. Pour un seul fichier, choisissez-le dans le tableau ci-dessus, puis cliquez sur **Download raw file**. Utilisez Blender 5.2 ou une version plus récente. Les textures sont incluses dans chaque fichier de bâtiment. Un fichier avec les environs est lié au bâtiment placé à côté de lui. Gardez donc les deux dans le même dossier.
 
 - Une unité correspond à un mètre et l’axe Z pointe vers le haut.
 - Les collections séparent les parties restituées des ajouts conjecturaux et des éléments de présentation.
@@ -37,13 +37,15 @@ Sur la [page d’accueil du dépôt](https://github.com/leveo/3dbiblemuseum-open
 - Dans le Second Temple, n’affichez qu’une entrée du vestibule à la fois : `B · 14A`, ou les deux collections `14B`. Elles suivent des récits antiques différents. Le fichier s’ouvre avec `14A`.
 - Dans le même fichier, **Scene › Custom Properties › Walk openings** ouvre les portes du Temple et écarte le voile de devant.
 - L’intérieur du Saint des Saints suit la Mishna : deux voiles, des murs couverts de feuilles d’or et une pierre basse. Là où le texte ne donne ni dimension ni motif, les détails sont une proposition de notre part.
+- La salle qui le précède abrite le chandelier, la table avec les pains et l’autel des parfums. La Bible et les textes rabbiniques en donnent l’ordre. Les distances exactes sont notre choix.
+- Le grand prêtre se tient près du grand autel, avec un mouton pour l’holocauste, et une seconde fois dans la salle. Six autres offrandes sont masquées dans `B · 11B`. N’en affichez qu’une à la fois et masquez le mouton.
 - Dans un fichier avec les environs, la ligne de temps comporte des repères pour les saisons et les heures d’ensoleillement.
 
 ## Jusqu’où s’y fier
 
 Ce sont des restitutions fondées sur la recherche, et non des relevés. Une grande partie de chaque bâtiment a disparu. Là où les indices manquent, la forme est une proposition de notre part, et pour certaines parties sur lesquelles les spécialistes divergent, nous avons dû retenir une solution. Les maisons, les arbres et la végétation des environs sont là à titre d’illustration. Aucun des auteurs ou institutions cités dans les crédits n’a relu ni cautionné ce travail, et aucun spécialiste indépendant n’a encore examiné les modèles.
 
-Les modèles ont été réalisés pour le Musée biblique 3D avec OpenAI Codex, Blender et Python.
+Les modèles ont été réalisés pour le Musée biblique 3D avec OpenAI Codex, Claude d’Anthropic, Blender et Python. Dans le Second Temple, le grand prêtre, certains animaux et les récipients de farine proviennent de maillages générés avec Tripo Studio. Le mouton et le taureau adaptent des modèles CC0 de Grab3D, et les arbres de tous les environs ont été générés avec ProcThreeTree. Les [crédits](models/01-jerusalem-second-temple/CREDITS.md) détaillent ces éléments et leurs conditions.
 
 Cette traduction a été réalisée avec l’aide de l’intelligence artificielle. La relecture par des spécialistes indépendants et la vérification par des locuteurs natifs restent à faire.
 
