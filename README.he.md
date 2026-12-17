@@ -29,7 +29,7 @@
 | אפסוס, אמצע המאה השנייה | [great-theatre-2nd-century.blend](models/02-ephesus/great-theatre-2nd-century.blend) | [great-theatre-2nd-century-surroundings.blend](models/02-ephesus/great-theatre-2nd-century-surroundings.blend) | [המקורות שצוטטו](models/02-ephesus/CREDITS.md) |
 | אפסוס, סוף המאה השישית | [basilica-of-st-john.blend](models/02-ephesus/basilica-of-st-john.blend) | [basilica-of-st-john-surroundings.blend](models/02-ephesus/basilica-of-st-john-surroundings.blend) | [המקורות שצוטטו](models/02-ephesus/CREDITS.md) |
 
-בית המקדש השני כבר פתוח לביקור באתר. אפסוס עדיין לא נפתחה שם, אבל את הדגמים שלה כבר אפשר להוריד כאן.
+בית המקדש השני ו[אפסוס](https://3dbiblemuseum.org/ephesus?lang=he) פתוחים לביקור באתר. את הדגמים אפשר להוריד גם כאן.
 
 האתר, הסיור הקולי והסרטים זמינים בתשע שפות: אנגלית, עברית, יוונית, גרמנית, ספרדית, פורטוגזית, צרפתית וסינית, בכתב מסורתי ובכתב מפושט.
 
