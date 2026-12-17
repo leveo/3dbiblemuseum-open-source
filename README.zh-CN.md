@@ -1,6 +1,6 @@
 # 3D 圣经博物馆 · 开源 Blender 模型
 
-<p align="center"><a href="README.md">English</a> · <b>简体中文</b></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>简体中文</b></p>
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue.svg)](LICENSE)
 
@@ -25,6 +25,8 @@
 
 第二圣殿已在网站开放。以弗所还没有在网站开放，但模型已经可以在这里下载。
 
+网站、语音导览和影片提供九种语言：英文、希伯来文、希腊文、德文、西班牙文、葡萄牙文、法文、繁体中文和简体中文。
+
 ## 打开模型
 
 在[仓库首页](https://github.com/leveo/3dbiblemuseum-open-source)点 **Code › Download ZIP**，可以一次下载全部模型（约 140 MB），不需要会用 Git。只要一个文件时，在上表选中它，再点 **Download raw file**。请用 Blender 5.2 或更新版本打开。贴图已打包在建筑文件里。带 `surroundings` 的文件会链接旁边的建筑文件，两者须放在同一个文件夹。
@@ -34,7 +36,7 @@
 - 建筑文件里，每个物体的自定义属性都有编号 `id`、所属构件 `component` 和名称 `title`。
 - 第二圣殿的殿廊门洞有两种方案，依据不同的古代记载。每次只显示一种：`B · 14A`，或两个 `14B` 集合。打开时默认显示 `14A`。
 - 在同一个文件里，用 **Scene › Custom Properties › Walk openings** 打开殿门并拉开前面的帷幕。
-- 至圣所内部依据《密释纳》制作：两道幔子、贴金片的墙面和一块低矮的石头。原文没有写明的尺寸和纹样由我们提出方案。
+- 至圣所内部依据《米示拿》制作：两道幔子、贴金片的墙面和一块低矮的石头。原文没有写明的尺寸和纹样由我们提出方案。
 - 周围环境文件的时间轴上有季节与日照时刻的标记。
 
 ## 可信程度
@@ -42,6 +44,8 @@
 这些模型是参考研究资料的复原，不是测绘成果。建筑的大部分已经不存。证据不足的地方由我们提出方案，有些部位学界意见不一，我们只能选取其一。周围环境里的房屋、树木和植被仅作示意。署名中的作者和机构没有审核或认可本项目，目前也还没有独立专家审核过这些模型。
 
 模型由 3D 圣经博物馆借助 OpenAI Codex、Blender 和 Python 制作。
+
+网站和本页的译文由人工智能辅助完成。新增的希伯来文、希腊文、德文、西班牙文、葡萄牙文、法文和繁体中文七种语言，仍待独立专家及母语人士审校。
 
 ## 审核、指正与贡献
 

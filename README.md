@@ -1,6 +1,6 @@
 # 3D Bible Museum · Open Blender models
 
-<p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
+<p align="center"><b>English</b> · <a href="README.he.md">עברית</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue.svg)](LICENSE)
 
@@ -25,6 +25,8 @@ Editable Blender models of places in the Bible and early church history, with cr
 
 The Second Temple is open on the site. Ephesus is not open there yet, but you can already download its models here.
 
+The site, its audio guide and its films are in nine languages: English, Hebrew, Greek, German, Spanish, Portuguese, French, and Chinese in traditional and simplified characters.
+
 ## Open a model
 
 Press **Code › Download ZIP** at the top of this page to get every model (about 140 MB). You do not need Git. For a single file, choose it above and press **Download raw file**. Use Blender 5.2 or later. Textures are packed inside each building file. A surroundings file links to the building beside it, so keep both in the same folder.
@@ -42,6 +44,8 @@ Press **Code › Download ZIP** at the top of this page to get every model (abou
 These are research-informed reconstructions, not surveys. Much of each building is lost. Where evidence runs out, the shape is our proposal, and scholars disagree about parts that we had to settle one way. The houses, trees and planting in the surroundings are illustrative. No author or institution in the credits has reviewed or endorsed this work, and no independent specialist has reviewed the models yet.
 
 The models were made for 3D Bible Museum with OpenAI Codex, Blender and Python.
+
+The translations on the site and of this page were made with AI assistance. Independent specialist review and native-speaker review of the seven newest languages are still pending: Hebrew, Greek, German, Spanish, Portuguese, French and Traditional Chinese.
 
 ## Check, correct or contribute
 
